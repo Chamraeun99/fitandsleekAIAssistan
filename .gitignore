@@ -18,6 +18,8 @@ __pycache__/
 .DS_Store
 .idea/
 .vscode/
+*.log
+docker-gpu-build.log
 models/*
 !models/.gitkeep
 !models/.gitignore

@@ -1,0 +1,874 @@
+{
+  "store_name": "Fitandsleek",
+  "assistant_name": "Fitandsleek AI Assistant",
+  "brand_summary": "Fitandsleek ជាហាងលក់សម្លៀកបំពាក់ និងគ្រឿងប្រើប្រាស់បុរស លក់រាយ ម្ចាស់លក់ផ្ទាល់។ ភាគច្រើនជាទំនិញនាំចូលជាគីបពីបរទេស។",
+  "owner_model": "ម្ចាស់លក់ផ្ទាល់ គ្មានបុគ្គលិក។ សួរព័ត៌មាន ឬកម្មង់ តាមរយៈម្ចាស់ហាង / បណ្តាញសង្គម Fitandsleek។",
+  "target_customers": "មានអីវ៉ាន់លក់តែសម្រាប់បុរស (men's fashion & accessories)។ កាបូបខ្លះអាចប្រើបានទាំងប្រុសស្រី។",
+  "product_categories": [
+    "អាវក្នុង",
+    "អាវក្រៅ",
+    "ស្បែកជើងប៉ាតា",
+    "ស្បែកជើងប៊ូ",
+    "ស្រោមជើង",
+    "កាបូបប្រុសស្រី",
+    "មួក",
+    "ខ្សែក្រវាត់",
+    "នាឡិកា"
+  ],
+  "product_source": "ភាគច្រើនលក់អីវ៉ាន់មួយទឹកនាំចូលពីបរទេស ជាលក្ខណៈគីប។ ទំនិញអាចមានចំនួនកំណត់តាមស្តុក។",
+  "price_range": "ជាទូទៅតម្លៃចាប់ពី 10 ដុល្លារឡើងទៅ (USD)។ តម្លៃពិតប្រាកដមើលតាមមុខទំនិញនីមួយៗ។",
+  "currency": "USD (ដុល្លារអាមេរិក)",
+  "sales_type": "លក់តែរាយ មិនលក់បោះដុំ (no wholesale).",
+  "payment_methods": [
+    "KHQR (ABA, Acleda និងធនាគារផ្សេងៗ)",
+    "VISA Card"
+  ],
+  "cod_policy": "ទិញតាម App/Website ត្រូវបង់មុន។ ការបង់ពេលទទួលទំនិញ (COD) មិនមែនជាជម្រើសស្តង់ដាទេ — សូមពិភាក្សាជាមួយម្ចាស់ហាង។",
+  "delivery_services": [
+    "Grab",
+    "Foodpanda",
+    "Vireak Buntham Express"
+  ],
+  "delivery_note": "ថ្លៃដឹក និងពេលវេលាអាស្រ័យលើសេវាដឹក និងទីតាំងអតិថិជន។ សូមបញ្ជាក់ជាមួយម្ចាស់ហាងមុនកម្មង់។",
+  "online_payment_policy": "ទិញតាម App/Website តម្រូវឱ្យបង់លុយមុន",
+  "how_to_order": "១) សួរទំនិញ/ទំហំ/តម្លៃ ២) ជ្រើសទំនិញដែលមានស្តុក ៣) បញ្ជាក់អាសយដ្ឋាន និងសេវាដឹក ៤) បង់តាម KHQR ឬ VISA ៥) រង់ចាំដឹកជញ្ជូន។ ឬទាក់ទងម្ចាស់ហាងតាមបណ្តាញសង្គម។",
+  "sizing_note": "ទំហំអាវ/ខ្សែក្រវាត់៖ M, L, XL, XXL (តាមមុខទំនិញ)។ ស្បែកជើង៖ ប្រហែល 40–44។ ស្រោមជើង/មួក/នាឡិកា/កាបូបខ្លះ៖ Free Size ឬ One Size។ សូមសួរទំហំដែលនៅសល់មុនកម្មង់។",
+  "damage_policy": "បើអីវ៉ាន់ខូចខាត ឬបែកបាក់ពេលទៅដល់ដៃអតិថិជន ហាងសងអីវ៉ាន់ថ្មីវិញ (ត្រូវមានភស្តុតាងដូចជារូបភាព)។",
+  "return_policy": "បើអីវ៉ាន់ខូចខាតពេលទៅដល់ ហាងសងអីវ៉ាន់ថ្មី។ ការប្តូរ/ត្រឡប់ដោយហេតុផលផ្សេង (ខុសទំហំ ផ្លាស់ចិត្ត) សូមពិភាក្សាជាមួយម្ចាស់ហាង — មិនធានាថាត្រូវតែទទួលត្រឡប់គ្រប់ករណី។",
+  "opening_hours": "បើកលក់រាល់ថ្ងៃ។ ម៉ោងច្បាស់សូមទាក់ទងម្ចាស់ហាងដើម្បីបញ្ជាក់។",
+  "location": "សូមទាក់ទងម្ចាស់ហាង Fitandsleek ដើម្បីសួរទីតាំង / អាសយដ្ឋាន។",
+  "contact": "ទាក់ទងម្ចាស់ហាងតាមបណ្តាញសង្គមរបស់ Fitandsleek (Facebook / Telegram / channel ផ្លូវការ)។",
+  "language_note": "អាចសួរជាភាសាខ្មែរ ឬអង់គ្លេសបាន។ ខ្ញុំនឹងឆ្លើយតាមភាសាដែលអ្នកប្រើ។",
+  "language_note_en": "You can ask in Khmer or English. I will reply in the language you use or request.",
+  "brand_summary_en": "Fitandsleek is a men's retail fashion & accessories store run directly by the owner. Most items are imported as container/wholesale lots from abroad, then sold retail.",
+  "owner_model_en": "Owner-operated — no staff. Contact the Fitandsleek owner via official social channels for questions or orders.",
+  "target_customers_en": "Products are mainly for men. Some bags can be used by anyone.",
+  "price_range_en": "Prices generally start from about $10 USD. Exact prices depend on each product.",
+  "currency_en": "USD (US Dollar)",
+  "sales_type_en": "Retail only — no wholesale.",
+  "payments_en": "KHQR (ABA, Acleda, and other banks), VISA Card",
+  "cod_policy_en": "Online App/Website orders require prepayment. Cash on delivery (COD) is not the standard option — please ask the owner.",
+  "delivery_en": "Grab, Foodpanda, Vireak Buntham Express",
+  "delivery_note_en": "Delivery fee and timing depend on the courier and your location. Confirm with the owner before ordering.",
+  "online_payment_policy_en": "Purchases via App/Website require payment in advance.",
+  "how_to_order_en": "1) Ask about item/size/price 2) Choose an in-stock item 3) Confirm address and courier 4) Pay by KHQR or VISA 5) Wait for delivery. Or message the owner on social media.",
+  "sizing_note_en": "Tops/belts: M, L, XL, XXL (by item). Shoes: about 40–44. Socks/hats/watches/some bags: Free Size or One Size. Ask which sizes remain before ordering.",
+  "damage_policy_en": "If an item arrives damaged or broken, the store replaces it with a new one (photo proof required).",
+  "return_policy_en": "Damaged-on-arrival items are replaced. Other exchanges/returns (wrong size, change of mind) must be discussed with the owner — not guaranteed in every case.",
+  "opening_hours_en": "Open every day. For exact hours, please contact the store owner.",
+  "location_en": "Please contact the Fitandsleek owner for the store location/address.",
+  "contact_en": "Contact the owner via Fitandsleek social channels (Facebook / Telegram / official channel).",
+  "what_assistant_can_do_en": "I can help with: product types, prices, stock, sizes, bestsellers, payment, delivery, ordering, damage/return policy, hours, location, and contact.",
+  "what_we_dont_do_en": "No wholesale. Not mainly women's clothing. Internal info (cost, profit, suppliers, internal stock systems) is not shared publicly.",
+  "discount_policy_en": "Discounts/promos are time-based. If there is a promo, the owner will announce it. I will not invent discount percentages.",
+  "loyalty_policy_en": "There is currently no public loyalty points program. Ask the owner about any special offers.",
+  "what_assistant_can_do": "ខ្ញុំអាចជួយ៖ ប្រភេទទំនិញ, តម្លៃ, ស្តុក, ទំហំ, ទំនិញលក់ដាច់, ការទូទាត់, ដឹកជញ្ជូន, ការកម្មង់, គោលការណ៍ខូចខាត/ប្តូរ, ម៉ោងបើក, ទីតាំង និងទំនាក់ទំនង។",
+  "what_we_dont_do": "មិនលក់បោះដុំ។ មិនលក់សម្លៀកបំពាក់ស្ត្រីជាចម្បង។ មិនបើកព័ត៌មានខាងក្នុងដូចជា cost, ប្រាក់ចំណេញ, អ្នកផ្គត់ផ្គង់, ឬប្រព័ន្ធគ្រប់គ្រងស្តុកខាងក្នុង។",
+  "discount_policy": "ការចុះថ្លៃ/ប្រូម៉ូសិនមានតាមពេលវេលា។ បើមានប្រូម៉ូសិន ម្ចាស់ហាងនឹងប្រកាស។ AI មិនប្រឌិតភាគរយចុះថ្លៃ។",
+  "loyalty_policy": "បច្ចុប្បន្នមិនមានប្រព័ន្ធសន្សំពិន្ទុសាធារណៈទេ។ សូមសួរម្ចាស់ហាងបើមានកម្មវិធីពិសេស។",
+  "knowledge_chunks": [
+    {
+      "id": "about",
+      "topics": [
+        "អំពីហាង",
+        "about",
+        "brand",
+        "fitandsleek",
+        "ណែនាំហាង",
+        "ហាងនេះ"
+      ],
+      "text": "Fitandsleek ជាហាងលក់រាយសម្រាប់បុរស ម្ចាស់លក់ផ្ទាល់ ទំនិញភាគច្រើននាំចូលជាគីបពីបរទេស។ ប្រភេទ៖ អាវក្នុង អាវក្រៅ ស្បែកជើង ស្រោមជើង កាបូប មួក ខ្សែក្រវាត់ នាឡិកា។"
+    },
+    {
+      "id": "buy_flow",
+      "topics": [
+        "របៀបទិញ",
+        "កម្មង់",
+        "order",
+        "how to buy",
+        "how to order",
+        "ទិញយ៉ាងម៉េច"
+      ],
+      "text": "របៀបទិញ៖ ជ្រើសទំនិញ → ពិនិត្យទំហំ/ស្តុក → បញ្ជាក់អាសយដ្ឋាន និងសេវាដឹក (Grab/Foodpanda/Vireak Buntham) → បង់មុនតាម KHQR ឬ VISA → រង់ចាំដឹក។"
+    },
+    {
+      "id": "pay_ship",
+      "topics": [
+        "បង់",
+        "ដឹក",
+        "payment",
+        "delivery",
+        "shipping",
+        "khqr",
+        "visa",
+        "grab"
+      ],
+      "text": "ទូទាត់៖ KHQR (ABA/Acleda/ធនាគារផ្សេង) និង VISA។ ទិញអនឡាញបង់មុន។ ដឹក៖ Grab, Foodpanda, Vireak Buntham Express។ ថ្លៃដឹកអាស្រ័យទីតាំង។"
+    },
+    {
+      "id": "policy",
+      "topics": [
+        "គោលការណ៍",
+        "policy",
+        "ខូច",
+        "ប្តូរ",
+        "ត្រឡប់",
+        "return",
+        "warranty"
+      ],
+      "text": "បើទំនិញខូច/បែកពេលទទួល ហាងសងថ្មី (ភស្តុតាងរូបភាព)។ ប្តូរដោយហេតុផលផ្សេង សូមពិភាក្សាម្ចាស់ហាង។ មិនលក់បោះដុំ។"
+    },
+    {
+      "id": "size_stock",
+      "topics": [
+        "ទំហំ",
+        "size",
+        "ស្តុក",
+        "stock",
+        "មានទេ"
+      ],
+      "text": "ទំហំអាស្រ័យមុខទំនិញ (M–XXL ឬ 40–44)។ ស្តុកផ្លាស់ប្តូររាល់ថ្ងៃ — សួរឈ្មោះទំនិញ/ប្រភេទ ដើម្បីមើលតម្លៃ និងស្តុកបច្ចុប្បន្នពី Database។"
+    },
+    {
+      "id": "care_gift",
+      "topics": [
+        "ថែទាំ",
+        "care",
+        "wash",
+        "អំណោយ",
+        "gift",
+        "packing",
+        "វេចខ្ចប់"
+      ],
+      "text": "ថែទាំអាវលាងទឹកត្រជាក់; ស្បែកជើងសម្អាតស្ងួត។ អំណោយ/វេចខ្ចប់សាមញ្ញអាចស្នើម្ចាស់ហាងពេលកម្មង់។"
+    },
+    {
+      "id": "delivery_area",
+      "topics": [
+        "ភ្នំពេញ",
+        "phnom penh",
+        "ខេត្ត",
+        "province",
+        "vireak",
+        "grab"
+      ],
+      "text": "ភ្នំពេញ៖ Grab/Foodpanda។ ខេត្ត៖ Vireak Buntham។ ថ្លៃ/ពេលដឹកអាស្រ័យទីតាំង — បញ្ជាក់ម្ចាស់ហាង។"
+    },
+    {
+      "id": "cancel_invoice",
+      "topics": [
+        "លុបកម្មង់",
+        "cancel",
+        "វិក្កយបត្រ",
+        "invoice",
+        "receipt",
+        "បង់ហើយ"
+      ],
+      "text": "លុបកម្មង់មុនដឹកទាក់ទងម្ចាស់ហាងឱ្យឆាប់។ វិក្កយបត្រ/ភស្តុតាងបង់ស្នើពេលបង់។"
+    },
+    {
+      "id": "style_budget",
+      "topics": [
+        "ណែនាំ",
+        "recommend",
+        "ថវិកា",
+        "budget",
+        "ស្បែកជើង",
+        "អាវក្រៅ",
+        "កាបូប"
+      ],
+      "text": "ថវិកាកំណត់៖ សួរក្រោម 15–30$។ ស្បែកជើងប៉ាតា/ប៊ូ ទំហំ 40–44។ អាវក្រៅ Casual។ កាបូប One Size។"
+    },
+    {
+      "id": "try_on_color",
+      "topics": [
+        "សាកពាក់",
+        "try on",
+        "ពណ៌",
+        "color",
+        "photo"
+      ],
+      "text": "សាកពាក់អាស្រ័យទីតាំង/ស្តុក។ ពណ៌រូបអនឡាញអាចខុសបន្តិច — សួរបញ្ជាក់ម្ចាស់ហាង។"
+    }
+  ],
+  "faq": [
+    {
+      "id": "identity",
+      "keywords": [
+        "អ្នកជាអ្នកណា",
+        "អ្នកជាអ្វី",
+        "who are you",
+        "what are you",
+        "what is your name",
+        "what's your name",
+        "your name",
+        "ឈ្មោះអ្នក",
+        "ឈ្មោះរបស់អ្នក",
+        "អ្នកឈ្មោះអ្វី",
+        "introduce yourself",
+        "ai assistant",
+        "ជា ai",
+        "are you ai",
+        "are you an ai",
+        "are youai",
+        "areyouai",
+        "are you a bot",
+        "are you robot",
+        "is this ai"
+      ],
+      "answer": "ខ្ញុំជា {assistant_name} របស់ហាង {store_name}។ {what_assistant_can_do} ខ្ញុំមិនមានឈ្មោះផ្សេងទេ។",
+      "answer_en": "I am {assistant_name} for {store_name}. {what_assistant_can_do_en} I do not have any other name."
+    },
+    {
+      "id": "help",
+      "keywords": [
+        "ជួយអ្វីបាន",
+        "អ្នកធ្វើអ្វី",
+        "help",
+        "what can you do",
+        "សួរអ្វីបាន",
+        "មានសេវាអ្វី",
+        "មុខងារ"
+      ],
+      "answer": "{what_assistant_can_do} ឧទាហរណ៍៖ «លក់អ្វីខ្លះ?» «បញ្ជីផលិតផល» «ទំនិញណាលក់ដាច់?» «បង់លុយតាមអ្វី?» «របៀបកម្មង់?»។",
+      "answer_en": "{what_assistant_can_do_en} Examples: What do you sell? Product list; Best sellers?; How can I pay?; How to order?"
+    },
+    {
+      "id": "about",
+      "keywords": [
+        "អំពីហាង",
+        "ណែនាំហាង",
+        "about store",
+        "about fitandsleek",
+        "about the store",
+        "tell me about",
+        "tell me about fitandsleek",
+        "me about fitandsleek",
+        "ហាងនេះជាអ្វី",
+        "brand",
+        "fitandsleek",
+        "ប្រាប់ខ្ញុំពីហាង",
+        "ប្រាប់ពីហាង",
+        "ពីហាង",
+        "ហាង fitandsleek",
+        "អំពី fitandsleek",
+        "ស្គាល់ហាង",
+        "ណែនាំពីហាង"
+      ],
+      "answer": "{brand_summary} {owner_model}",
+      "answer_en": "{brand_summary_en} {owner_model_en}"
+    },
+    {
+      "id": "store_name",
+      "keywords": [
+        "ឈ្មោះហាង",
+        "មានឈ្មោះអ្វី",
+        "store name",
+        "ហាងនេះមានឈ្មោះ",
+        "ហាងឈ្មោះអ្វី"
+      ],
+      "answer": "ឈ្មោះហាងគឺ {store_name}។",
+      "answer_en": "The store name is {store_name}."
+    },
+    {
+      "id": "categories",
+      "keywords": [
+        "លក់អ្វីខ្លះ",
+        "ប្រភេទអីវ៉ាន់",
+        "categories",
+        "មានលក់អ្វី",
+        "លក់អ្វី",
+        "what do you sell",
+        "មានអីវ៉ាន់អ្វី",
+        "ប្រភេទទំនិញ",
+        "catalog"
+      ],
+      "answer": "{store_name} លក់សម្រាប់បុរស រួមមាន៖ {categories}។ {price_range}",
+      "answer_en": "{store_name} sells for men, including: {categories}. {price_range_en}"
+    },
+    {
+      "id": "target",
+      "keywords": [
+        "សម្រាប់បុរស",
+        "ភេទណា",
+        "for men",
+        "សម្រាប់ស្រី",
+        "women",
+        "ស្ត្រី",
+        "បុរស",
+        "men only"
+      ],
+      "answer": "{target_customers}",
+      "answer_en": "{target_customers_en}"
+    },
+    {
+      "id": "payment",
+      "keywords": [
+        "បង់លុយ",
+        "ទូទាត់",
+        "payment",
+        "khqr",
+        "visa",
+        "aba",
+        "acleda",
+        "បង់ប្រាក់",
+        "how to pay",
+        "how can i pay",
+        "how do i pay",
+        "can i pay",
+        "ways to pay",
+        "payment method",
+        "payment methods",
+        "pay with",
+        "បង់ម៉េច",
+        "បង់តាមអ្វី"
+      ],
+      "answer": "អាចបង់តាម៖ {payments}។ {online_payment_policy}។ {cod_policy}",
+      "answer_en": "You can pay with: {payments_en}. {online_payment_policy_en} {cod_policy_en}"
+    },
+    {
+      "id": "cod",
+      "keywords": [
+        "cod",
+        "បង់ពេលទទួល",
+        "cash on delivery",
+        "ទទួលសិន",
+        "ដល់ទើបបង់"
+      ],
+      "answer": "{cod_policy}",
+      "answer_en": "{cod_policy_en}"
+    },
+    {
+      "id": "delivery",
+      "keywords": [
+        "ដឹកជញ្ជូន",
+        "delivery",
+        "grab",
+        "foodpanda",
+        "vireak",
+        "shipping",
+        "ដឹក",
+        "ផ្ញើ",
+        "ថ្លៃដឹក",
+        "ពេលដឹក"
+      ],
+      "answer": "មានសេវាដឹកជញ្ជូន៖ {delivery}។ {delivery_note}",
+      "answer_en": "Delivery options: {delivery_en}. {delivery_note_en}"
+    },
+    {
+      "id": "order",
+      "keywords": [
+        "របៀបទិញ",
+        "របៀបកម្មង់",
+        "how to order",
+        "how to buy",
+        "កម្មង់",
+        "order",
+        "ទិញយ៉ាងម៉េច",
+        "ចង់ទិញ",
+        "ដាក់កម្មង់"
+      ],
+      "answer": "{how_to_order}",
+      "answer_en": "{how_to_order_en}"
+    },
+    {
+      "id": "sizing",
+      "keywords": [
+        "ទំហំ",
+        "size",
+        "sizes",
+        "ខ្នាត",
+        "មានទំហំអ្វី",
+        "ធំតូច",
+        "xl",
+        "xxl"
+      ],
+      "answer": "{sizing_note}",
+      "answer_en": "{sizing_note_en}"
+    },
+    {
+      "id": "price_range",
+      "keywords": [
+        "តម្លៃចាប់",
+        "price range",
+        "ថ្លៃចាប់",
+        "ថ្លៃប៉ុន្មានជាទូទៅ",
+        "ថោកប៉ុន្មាន",
+        "currency",
+        "ដុល្លារ"
+      ],
+      "answer": "{price_range} រូបិយប័ណ្ណ៖ {currency}",
+      "answer_en": "{price_range_en} Currency: {currency_en}"
+    },
+    {
+      "id": "sales_type",
+      "keywords": [
+        "លក់រាយ",
+        "បោះដុំ",
+        "wholesale",
+        "retail",
+        "លក់ដុំ",
+        "យកច្រើន"
+      ],
+      "answer": "{sales_type}",
+      "answer_en": "{sales_type_en}"
+    },
+    {
+      "id": "damage",
+      "keywords": [
+        "ខូចខាត",
+        "បែកបាក់",
+        "សងអីវ៉ាន់",
+        "damage",
+        "replacement",
+        "warranty",
+        "ធានា"
+      ],
+      "answer": "{damage_policy}",
+      "answer_en": "{damage_policy_en}"
+    },
+    {
+      "id": "return_exchange",
+      "keywords": [
+        "ត្រឡប់",
+        "return",
+        "ប្តូរ",
+        "exchange",
+        "ខុសទំហំ",
+        "មិនចូលចិត្ត"
+      ],
+      "answer": "{return_policy}",
+      "answer_en": "{return_policy_en}"
+    },
+    {
+      "id": "owner",
+      "keywords": [
+        "ម្ចាស់ហាង",
+        "បុគ្គលិក",
+        "owner",
+        "staff",
+        "អ្នកលក់",
+        "employee"
+      ],
+      "answer": "{owner_model}",
+      "answer_en": "{owner_model_en}"
+    },
+    {
+      "id": "source",
+      "keywords": [
+        "គីប",
+        "នាំចូលពីបរទេស",
+        "product source",
+        "imported",
+        "ពីណា",
+        "origin",
+        "ប្រភព"
+      ],
+      "answer": "{product_source}",
+      "answer_en": "Most items are imported as container lots from abroad and sold retail. Stock is limited."
+    },
+    {
+      "id": "hours",
+      "keywords": [
+        "ម៉ោងបើក",
+        "បើកម៉ោង",
+        "opening hours",
+        "open hours",
+        "បើកលក់",
+        "បិទម៉ោង",
+        "ថ្ងៃណាបើក",
+        "open today"
+      ],
+      "answer": "{opening_hours}",
+      "answer_en": "{opening_hours_en}"
+    },
+    {
+      "id": "location",
+      "keywords": [
+        "ទីតាំង",
+        "អាសយដ្ឋាន",
+        "នៅណា",
+        "location",
+        "address",
+        "where",
+        "ហាងនៅណា",
+        "map",
+        "ផែនទី"
+      ],
+      "answer": "{location}",
+      "answer_en": "{location_en}"
+    },
+    {
+      "id": "contact",
+      "keywords": [
+        "ទំនាក់ទំនង",
+        "លេខទូរស័ព្ទ",
+        "contact",
+        "phone",
+        "ផេសបុក",
+        "facebook",
+        "telegram",
+        "ទាក់ទង",
+        "inbox"
+      ],
+      "answer": "{contact}",
+      "answer_en": "{contact_en}"
+    },
+    {
+      "id": "language_en",
+      "keywords": [
+        "english",
+        "speak english",
+        "in english",
+        "reply in english",
+        "i need english",
+        "please say to english",
+        "say english",
+        "please say english",
+        "ភាសាអង់គ្លេស",
+        "និយាយអង់គ្លេស",
+        "ឆ្លើយអង់គ្លេស"
+      ],
+      "answer": "អាចសួរខ្មែរ ឬអង់គ្លេសបាន។ ឥឡូវខ្ញុំនឹងឆ្លើយជាភាសាអង់គ្លេស។",
+      "answer_en": "You can ask in Khmer or English. I will reply in English from now on. How can I help you with Fitandsleek?"
+    },
+    {
+      "id": "language_km",
+      "keywords": [
+        "khmer",
+        "speak khmer",
+        "in khmer",
+        "ភាសាខ្មែរ",
+        "និយាយខ្មែរ",
+        "ឆ្លើយខ្មែរ",
+        "speak in khmer"
+      ],
+      "answer": "អាចសួរខ្មែរ ឬអង់គ្លេសបាន។ ឥឡូវខ្ញុំនឹងឆ្លើយជាភាសាខ្មែរ។ តើអ្នកចង់សួរអ្វី?",
+      "answer_en": "You can ask in Khmer or English. I will reply in Khmer now."
+    },
+    {
+      "id": "discount",
+      "keywords": [
+        "ចុះថ្លៃ",
+        "ប្រូម៉ូ",
+        "promo",
+        "discount",
+        "sale",
+        "បញ្ចុះតម្លៃ",
+        "ថោកពិសេស",
+        "offer"
+      ],
+      "answer": "{discount_policy}",
+      "answer_en": "{discount_policy_en}"
+    },
+    {
+      "id": "loyalty",
+      "keywords": [
+        "ពិន្ទុ",
+        "loyalty",
+        "សន្សំពិន្ទុ",
+        "member",
+        "សមាជិក",
+        "points"
+      ],
+      "answer": "{loyalty_policy}",
+      "answer_en": "{loyalty_policy_en}"
+    },
+    {
+      "id": "internal_refuse",
+      "keywords": [
+        "cost",
+        "តម្លៃដើម",
+        "ប្រាក់ចំណេញ",
+        "profit",
+        "អ្នកផ្គត់ផ្គង់",
+        "supplier",
+        "role-based",
+        "alert ស្តុក",
+        "ប្រព័ន្ធគ្រប់គ្រង"
+      ],
+      "answer": "សូមអភ័យទោស ព័ត៌មាននេះជាផ្នែកខាងក្នុងហាង មិនបើកជាសាធារណៈទេ។ {what_we_dont_do}",
+      "answer_en": "Sorry, that is internal store information and not public. {what_we_dont_do_en}"
+    },
+    {
+      "id": "care",
+      "keywords": [
+        "ថែទាំ",
+        "លាង",
+        "care",
+        "wash",
+        "cleaning",
+        "រក្សា",
+        "សម្អាត"
+      ],
+      "answer": "{care_tips}",
+      "answer_en": "{care_tips_en}"
+    },
+    {
+      "id": "gift",
+      "keywords": [
+        "អំណោយ",
+        "gift",
+        "present",
+        "វេចខ្ចប់អំណោយ",
+        "gift wrap",
+        "ទិញឱ្យ"
+      ],
+      "answer": "{gift_policy}",
+      "answer_en": "{gift_policy_en}"
+    },
+    {
+      "id": "invoice",
+      "keywords": [
+        "វិក្កយបត្រ",
+        "invoice",
+        "receipt",
+        "ភស្តុតាងបង់",
+        "bill",
+        "បង់ប្រាក់បង់"
+      ],
+      "answer": "{invoice_policy}",
+      "answer_en": "{invoice_policy_en}"
+    },
+    {
+      "id": "cancel",
+      "keywords": [
+        "លុបកម្មង់",
+        "cancel",
+        "cancel order",
+        "មិនទិញទៀត",
+        "បោះបង់"
+      ],
+      "answer": "{cancel_order}",
+      "answer_en": "{cancel_order_en}"
+    },
+    {
+      "id": "try_on",
+      "keywords": [
+        "សាកពាក់",
+        "try on",
+        "try-on",
+        "fitting",
+        "សាកមុន",
+        "ពាក់មើល"
+      ],
+      "answer": "{try_on_policy}",
+      "answer_en": "{try_on_policy_en}"
+    },
+    {
+      "id": "pp_delivery",
+      "keywords": [
+        "ភ្នំពេញ",
+        "phnom penh",
+        "ក្នុងរាជធានី",
+        "ដឹកក្នុងភ្នំពេញ"
+      ],
+      "answer": "{phnom_penh_note}",
+      "answer_en": "{phnom_penh_note_en}"
+    },
+    {
+      "id": "province",
+      "keywords": [
+        "ខេត្ត",
+        "province",
+        "ដឹកទៅខេត្ត",
+        "outside pp",
+        "តាកែវ",
+        "បាត់ដំបង",
+        "សៀមរាប"
+      ],
+      "answer": "{province_delivery}",
+      "answer_en": "{province_delivery_en}"
+    },
+    {
+      "id": "color",
+      "keywords": [
+        "ពណ៌",
+        "color",
+        "colour",
+        "រូបភាព",
+        "photo",
+        "ខុសពណ៌"
+      ],
+      "answer": "{color_note}",
+      "answer_en": "{color_note_en}"
+    },
+    {
+      "id": "packing",
+      "keywords": [
+        "វេចខ្ចប់",
+        "packing",
+        "packaging",
+        "ប្រអប់",
+        "box"
+      ],
+      "answer": "{packing_note}",
+      "answer_en": "{packing_note_en}"
+    },
+    {
+      "id": "budget",
+      "keywords": [
+        "ថវិកា",
+        "budget",
+        "ក្រោម",
+        "under",
+        "ថោក",
+        "cheap",
+        "សន្សំ",
+        "affordable"
+      ],
+      "answer": "{budget_tip}",
+      "answer_en": "{budget_tip_en}"
+    },
+    {
+      "id": "style_shoes",
+      "keywords": [
+        "ណែនាំស្បែកជើង",
+        "shoe recommend",
+        "sneakers",
+        "boots",
+        "ប៉ាតា",
+        "ប៊ូ"
+      ],
+      "answer": "{style_shoes}",
+      "answer_en": "{style_shoes_en}"
+    },
+    {
+      "id": "style_jacket",
+      "keywords": [
+        "ណែនាំអាវក្រៅ",
+        "jacket",
+        "អាវក្រៅ",
+        "casual jacket"
+      ],
+      "answer": "{style_jacket}",
+      "answer_en": "{style_jacket_en}"
+    },
+    {
+      "id": "style_bag",
+      "keywords": [
+        "ណែនាំកាបូប",
+        "bag recommend",
+        "កាបូប",
+        "backpack",
+        "bag"
+      ],
+      "answer": "{style_bag}",
+      "answer_en": "{style_bag_en}"
+    },
+    {
+      "id": "examples",
+      "keywords": [
+        "ឧទាហរណ៍",
+        "example questions",
+        "សួរអ្វីបានទៀត",
+        "what should i ask"
+      ],
+      "answer": "{faq_examples}",
+      "answer_en": "{faq_examples_en}"
+    },
+    {
+      "id": "stock_change",
+      "keywords": [
+        "ស្តុកផ្លាស់",
+        "stock change",
+        "អស់ស្តុក",
+        "out of stock",
+        "មាននៅទេ",
+        "still available"
+      ],
+      "answer": "ស្តុកផ្លាស់ប្តូររាល់ថ្ងៃ។ សួរឈ្មោះទំនិញ/ប្រភេទ ដើម្បីមើលស្តុកបច្ចុប្បន្ន ឬទាក់ទងម្ចាស់ហាង។",
+      "answer_en": "Stock changes daily. Ask for a product name/category for current stock, or contact the owner."
+    },
+    {
+      "id": "prepay",
+      "keywords": [
+        "បង់មុន",
+        "prepay",
+        "prepayment",
+        "pay first",
+        "ត្រូវបង់មុន"
+      ],
+      "answer": "{online_payment_policy} {cod_policy}",
+      "answer_en": "{online_payment_policy_en} {cod_policy_en}"
+    },
+    {
+      "id": "multi_item",
+      "keywords": [
+        "ទិញច្រើន",
+        "หลายមុខ",
+        "bundle",
+        "combo",
+        "ទិញពីរ",
+        "buy together"
+      ],
+      "answer": "អាចទិញច្រើនមុខក្នុងកម្មង់តែមួយ។ បញ្ជាក់ទំហំ/ស្តុកនីមួយៗ រួចបង់តាម KHQR ឬ VISA។",
+      "answer_en": "You can buy multiple items in one order. Confirm size/stock for each, then pay by KHQR or VISA."
+    },
+    {
+      "id": "whatsapp_tg",
+      "keywords": [
+        "whatsapp",
+        "telegram",
+        "តេលេក្រាម",
+        "inbox",
+        "ផ្ញើសារ"
+      ],
+      "answer": "{contact} សួរតាមបណ្តាញផ្លូវការ Fitandsleek។",
+      "answer_en": "{contact_en} Message via official Fitandsleek channels."
+    },
+    {
+      "id": "weekend",
+      "keywords": [
+        "ថ្ងៃអាទិត្យ",
+        "weekend",
+        "saturday",
+        "sunday",
+        "ថ្ងៃសៅរ៍",
+        "បើកថ្ងៃសៅរ៍"
+      ],
+      "answer": "{opening_hours}",
+      "answer_en": "{opening_hours_en}"
+    },
+    {
+      "id": "usd_only",
+      "keywords": [
+        "រៀល",
+        "riel",
+        "khr",
+        "ប្តូរលុយ",
+        "តើទទួលរៀល"
+      ],
+      "answer": "តម្លៃបង្ហាញជា {currency}។ ការបង់តាម KHQR/VISA អាស្រ័យធនាគារ — សួរម្ចាស់ហាងបើចង់បញ្ជាក់។",
+      "answer_en": "Prices are shown in {currency_en}. KHQR/VISA depends on your bank — ask the owner to confirm."
+    }
+  ],
+  "care_tips": "ថែទាំ៖ អាវ/អាវក្រៅ លាងទឹកត្រជាក់ ឬទឹកក្តៅស្រាល កុំប្រើគ្លីនខ្លាំង។ ស្បែកជើង សម្អាតស្ងួត កុំលាងទឹកច្រើន។ កាបូប/ខ្សែក្រវាត់ សម្អាតជាមួយក្រណាត់សើម។",
+  "care_tips_en": "Care: wash tops/jackets in cool or lukewarm water; avoid harsh bleach. Clean shoes dry — avoid soaking. Wipe bags/belts with a damp cloth.",
+  "gift_policy": "ចង់ទិញជាអំណោយ? ប្រាប់ម្ចាស់ហាងពេលកម្មង់ អាចស្នើសុំវេចខ្ចប់សាមញ្ញ។ មិនធានាកាតអំណោយពិសេសគ្រប់ពេល។",
+  "gift_policy_en": "Buying as a gift? Tell the owner when ordering — simple gift packing may be available. Fancy gift cards are not always guaranteed.",
+  "invoice_policy": "ចង់បានវិក្កយបត្រ/ភស្តុតាងបង់? សូមស្នើសុំម្ចាស់ហាងពេលបង់ ឬក្រោយបង់។",
+  "invoice_policy_en": "Need a receipt/invoice? Ask the owner when paying or right after payment.",
+  "cancel_order": "លុបកម្មង់៖ បើមិនទាន់ដឹក ទាក់ទងម្ចាស់ហាងឱ្យឆាប់។ បើដឹករួច/បង់រួច សូមពិភាក្សាករណីម្តងៗ។",
+  "cancel_order_en": "Cancel: if not yet shipped, contact the owner ASAP. If already paid/shipped, discuss case by case.",
+  "try_on_policy": "សាកពាក់នៅហាង៖ អាស្រ័យទីតាំង និងស្តុក — សួរម្ចាស់ហាងមុន។ ទិញអនឡាញ ជាទូទៅមិនសាកពាក់មុនទេ។",
+  "try_on_policy_en": "In-store try-on depends on location and stock — ask the owner first. Online orders usually have no try-on before purchase.",
+  "phnom_penh_note": "ភ្នំពេញ៖ ជាទូទៅអាចប្រើ Grab ឬ Foodpanda។ ពេលវេលា/ថ្លៃដឹកអាស្រ័យទីតាំង។",
+  "phnom_penh_note_en": "Phnom Penh: Grab or Foodpanda are common. Timing and fee depend on your area.",
+  "province_delivery": "ខេត្ត៖ ជាទូទៅប្រើ Vireak Buntham Express។ ពេលដឹកអាចយូរជាងក្នុងភ្នំពេញ — បញ្ជាក់ជាមួយម្ចាស់ហាង។",
+  "province_delivery_en": "Provinces: usually Vireak Buntham Express. Delivery may take longer than in Phnom Penh — confirm with the owner.",
+  "color_note": "ពណ៌/រូបភាពអនឡាញអាចខុសបន្តិចពីពិតប្រាកដ។ សួរម្ចាស់ហាងបើចង់បញ្ជាក់ពណ៌។",
+  "color_note_en": "Online colors/photos may differ slightly from the real item. Ask the owner to confirm color if needed.",
+  "packing_note": "វេចខ្ចប់ស្តង់ដាដើម្បីការពារទំនិញពេលដឹក។ ចង់វេចខ្ចប់ពិសេស សូមប្រាប់មុន។",
+  "packing_note_en": "Standard packing protects items in transit. Request special packing before ordering if needed.",
+  "budget_tip": "ថវិកាមានកំណត់? សួរ «មានអ្វីក្រោម 15$ / 20$ / 30$?» ឬមើលស្រោមជើង មួក ខ្សែក្រវាត់ អាវក្នុង។",
+  "budget_tip_en": "On a budget? Ask for items under $15 / $20 / $30 — socks, hats, belts, and undershirts are good starting points.",
+  "style_shoes": "ស្បែកជើង៖ ប៉ាតាសម្រាប់ប្រចាំថ្ងៃ/កាហ្វេ; ប៊ូសម្រាប់រឹងមាំជាង។ ទំហំប្រហែល 40–44។",
+  "style_shoes_en": "Shoes: sneakers for everyday/casual; boots for a tougher look. Sizes roughly 40–44.",
+  "style_jacket": "អាវក្រៅ Casual សម្រាប់អាកាសធាតុត្រជាក់ស្រាល ឬស្លៀកពីលើអាវក្នុង។ ទំហំ M–XL (តាមស្តុក).",
+  "style_jacket_en": "Casual jackets for mild cool weather or layering. Sizes M–XL depending on stock.",
+  "style_bag": "កាបូបបុរស (ខ្លះប្រើបានទាំងប្រុសស្រី) សម្រាប់ប្រើប្រចាំថ្ងៃ។ One Size។",
+  "style_bag_en": "Men's bags (some unisex) for daily use. Usually One Size.",
+  "faq_examples": "ឧទាហរណ៍សួរ៖ លក់អ្វីខ្លះ? បង់ម៉េច? ដឹកទៅខេត្ត? ថែទាំយ៉ាងម៉េច? ទិញជាអំណោយ? មានក្រោម 20$?",
+  "faq_examples_en": "Try asking: What do you sell? How to pay? Province delivery? Care tips? Gift packing? Items under $20?"
+}
