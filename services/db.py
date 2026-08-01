@@ -26,6 +26,7 @@ def get_db_connection():
 
 
 def compact_product(row):
+    image = row.get("image_url") or row.get("main_image") or row.get("image_path")
     return {
         "id": row.get("id"),
         "name": row.get("name"),
@@ -33,6 +34,8 @@ def compact_product(row):
         "stock": row.get("stock"),
         "sizes": row.get("sizes"),
         "category": row.get("category"),
+        "image_url": image,
+        "slug": row.get("slug"),
     }
 
 
@@ -43,6 +46,7 @@ def compact_lot(row):
         "color": row.get("color"),
         "qty": row.get("quantity_on_hand"),
         "price": row.get("unit_price"),
+        "image_url": row.get("image_url") or row.get("main_image"),
     }
 
 
@@ -56,10 +60,24 @@ def fetch_db_products():
                     SELECT
                         p.id,
                         p.name,
+                        p.slug,
                         p.price,
                         p.stock,
                         p.sizes,
-                        c.name AS category
+                        c.name AS category,
+                        COALESCE(
+                            NULLIF(BTRIM(p.image_url), ''),
+                            NULLIF(BTRIM(p.main_image), ''),
+                            (
+                                SELECT NULLIF(BTRIM(pi.path), '')
+                                FROM product_images pi
+                                WHERE pi.product_id = p.id
+                                ORDER BY pi.is_primary DESC NULLS LAST,
+                                         pi.sort_order ASC NULLS LAST,
+                                         pi.id ASC
+                                LIMIT 1
+                            )
+                        ) AS image_url
                     FROM products p
                     LEFT JOIN categories c ON c.id = p.category_id
                     WHERE COALESCE(p.is_active, TRUE) = TRUE
@@ -76,7 +94,11 @@ def fetch_db_products():
                         il.size,
                         il.color,
                         il.quantity_on_hand,
-                        il.unit_price
+                        il.unit_price,
+                        COALESCE(
+                            NULLIF(BTRIM(p.image_url), ''),
+                            NULLIF(BTRIM(p.main_image), '')
+                        ) AS image_url
                     FROM inventory_lots il
                     JOIN products p ON p.id = il.product_id
                     WHERE COALESCE(il.is_sellable, TRUE) = TRUE

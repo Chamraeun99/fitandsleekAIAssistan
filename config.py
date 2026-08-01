@@ -23,10 +23,10 @@ DB_CACHE_TTL_SEC = 30
 STORE_CACHE_TTL_SEC = 10
 MAX_HISTORY_TURNS = 2
 MAX_NEW_TOKENS = int(os.getenv("MAX_NEW_TOKENS", "64"))
-PRODUCT_LIMIT = 4
-LOT_LIMIT = 4
+PRODUCT_LIMIT = int(os.getenv("PRODUCT_LIMIT", "40"))
+LOT_LIMIT = int(os.getenv("LOT_LIMIT", "20"))
 
-ASSISTANT_NAME = "Fitandsleek AI Assistant"
+ASSISTANT_NAME = "Fit & Sleek AI Assistant"
 MODEL_ID = os.getenv("MODEL_ID", "Qwen/Qwen2.5-3B-Instruct").strip()
 HF_TOKEN = os.getenv("HF_TOKEN") or os.getenv("HUGGING_FACE_HUB_TOKEN") or None
 FORCE_CPU = os.getenv("FORCE_CPU", "").strip().lower() in {"1", "true", "yes"}

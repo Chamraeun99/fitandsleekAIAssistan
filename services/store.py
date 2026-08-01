@@ -156,6 +156,32 @@ def store_template_vars(store_info):
         "style_bag_en": store_info.get("style_bag_en", ""),
         "faq_examples": store_info.get("faq_examples", ""),
         "faq_examples_en": store_info.get("faq_examples_en", ""),
+        "sweet_phrases": store_info.get("sweet_phrases", ""),
+        "sweet_phrases_en": store_info.get("sweet_phrases_en", ""),
+        "ecommerce_response_tips": store_info.get("ecommerce_response_tips_km", ""),
+        "ecommerce_response_tips_km": store_info.get("ecommerce_response_tips_km", ""),
+        "ecommerce_response_tips_en": store_info.get("ecommerce_response_tips_en", ""),
+        "sales_tone": store_info.get("sales_tone", ""),
+        "sales_tone_en": store_info.get("sales_tone_en", ""),
+        "system_persona": store_info.get("system_persona", ""),
+        "seller_craft_km": store_info.get("seller_craft_km", ""),
+        "seller_craft_en": store_info.get("seller_craft_en", ""),
+        "seller_phrases_km": store_info.get("seller_phrases_km", ""),
+        "seller_phrases_en": store_info.get("seller_phrases_en", ""),
+        "seller_formula_km": store_info.get("seller_formula_km", ""),
+        "seller_formula_en": store_info.get("seller_formula_en", ""),
+        "sweet_words_km": store_info.get("sweet_words_km", ""),
+        "sweet_words_en": store_info.get("sweet_words_en", ""),
+        "men_fashion_seller_km": store_info.get("men_fashion_seller_km", ""),
+        "men_fashion_seller_en": store_info.get("men_fashion_seller_en", ""),
+        "men_fashion_phrases_km": store_info.get("men_fashion_phrases_km", ""),
+        "men_fashion_phrases_en": store_info.get("men_fashion_phrases_en", ""),
+        "men_recommend_skill_km": store_info.get("men_recommend_skill_km", ""),
+        "men_recommend_skill_en": store_info.get("men_recommend_skill_en", ""),
+        "men_recommend_examples_km": store_info.get("men_recommend_examples_km", ""),
+        "men_recommend_examples_en": store_info.get("men_recommend_examples_en", ""),
+        "body_fit_advice": store_info.get("body_fit_advice", ""),
+        "body_fit_advice_en": store_info.get("body_fit_advice_en", ""),
     }
 
 
@@ -168,10 +194,35 @@ def fill_store_answer(template, store_info):
         return str(template).strip()
 
 
+def apply_typo_corrections(text, store_info=None):
+    """Quietly fix common misspellings — never scold the user."""
+    info = store_info if store_info is not None else load_store_info()
+    corrections = info.get("typo_corrections") or {}
+    if not text or not corrections:
+        return text or ""
+
+    # Longer keys first so "tshrit" wins over "t"
+    items = sorted(
+        ((str(k).lower(), str(v)) for k, v in corrections.items() if k and v),
+        key=lambda kv: len(kv[0]),
+        reverse=True,
+    )
+    out = text
+    for bad, good in items:
+        if re.search(r"[\u1780-\u17FF]", bad):
+            if bad in out.lower():
+                # Case-insensitive replace for Khmer / mixed
+                out = re.sub(re.escape(bad), good, out, flags=re.IGNORECASE)
+            continue
+        out = re.sub(rf"(?<!\w){re.escape(bad)}(?!\w)", good, out, flags=re.IGNORECASE)
+    return out
+
+
 def match_faq_answer(cleaned, store_info, lang="km"):
     """Match best FAQ rule from store_info.json (editable without code changes)."""
     # Normalize so "How can I pay?" matches "how can i pay"
-    cleaned = re.sub(r"[^\w\s\u1780-\u17FF]", " ", (cleaned or "").lower())
+    cleaned = apply_typo_corrections(cleaned or "", store_info)
+    cleaned = re.sub(r"[^\w\s\u1780-\u17FF]", " ", cleaned.lower())
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
 
     def keyword_hit(kw):
