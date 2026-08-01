@@ -1,3 +1,14 @@
+---
+title: Fitandsleek AI Chat
+emoji: 🛍️
+colorFrom: pink
+colorTo: indigo
+sdk: gradio
+sdk_version: 5.49.1
+app_file: app.py
+pinned: false
+---
+
 # Fitandsleek AI
 
 Stack: **FAQ + DB + RAG + LLM** (+ optional **Train/LoRA**)
