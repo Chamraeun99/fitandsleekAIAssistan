@@ -38,6 +38,11 @@ demo = gr.ChatInterface(
         "ហាងមានលក់អ្វីខ្លះ?",
         "ទំនិញណាលក់ដាច់ជាងគេ?",
     ],
+    chatbot=gr.Chatbot(
+        render_markdown=True,
+        height=560,
+        placeholder="Ask about products — replies can include catalog photos.",
+    ),
     # Instant replies must never wait behind a slow LLM job
     concurrency_limit=None,
 )
@@ -61,5 +66,4 @@ if __name__ == "__main__":
     demo.launch(
         server_name="0.0.0.0",
         server_port=config.PORT,
-        footer_links=[],
     )
