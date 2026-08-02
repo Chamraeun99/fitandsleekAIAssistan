@@ -12,7 +12,12 @@ except ImportError:
 import gradio as gr
 
 import config
-from services.chat import predict
+from services.chat import (
+    _normalize_cached_focus,
+    message_text,
+    predict as predict_core,
+    update_product_focus_after_turn,
+)
 
 # Fix Windows console encoding for Khmer / Unicode output
 if hasattr(sys.stdout, "reconfigure"):
@@ -21,24 +26,47 @@ if hasattr(sys.stderr, "reconfigure"):
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 
+def chat(message, history, product_focus=None):
+    """
+    Gradio chat entry with explicit product-focus State.
+
+    State survives across turns in the browser tab so follow-ups like
+    «have size 20?» still know the prior product.
+    """
+    product_focus = _normalize_cached_focus(product_focus)
+    reply = predict_core(message, history, product_focus=product_focus)
+
+    text = message_text(message).strip()
+    new_focus = update_product_focus_after_turn(text, history or [], product_focus)
+    phrase = (new_focus or {}).get("phrase") if isinstance(new_focus, dict) else None
+    print(
+        f"[chat] hist={len(history or [])} focus={phrase!r} msg={text[:80]!r}",
+        flush=True,
+    )
+    return reply, new_focus
+
+
+product_focus_state = gr.State(None)
+
 demo = gr.ChatInterface(
-    fn=predict,
-    type="messages",
+    fn=chat,
+    additional_inputs=[product_focus_state],
+    additional_outputs=[product_focus_state],
     title="Fitandsleek AI Assistant",
     description=(
         "Ask in Khmer or English about Fitandsleek products, prices, stock, "
         "payment, and delivery. / សួរជាភាសាខ្មែរ ឬអង់គ្លេសបាន។"
     ),
+    # With additional_inputs, each example is [message, *additional_input_values]
     examples=[
-        "សួស្តី!",
-        "Hello",
-        "What is your return policy?",
-        "How can I pay?",
-        "មានអាវទេ?",
-        "Which size should I choose?",
+        ["សួស្តី!", None],
+        ["Hello", None],
+        ["What is your return policy?", None],
+        ["How can I pay?", None],
+        ["មានអាវទេ?", None],
+        ["Which size should I choose?", None],
     ],
     chatbot=gr.Chatbot(
-        type="messages",
         render_markdown=True,
         height=560,
     ),
