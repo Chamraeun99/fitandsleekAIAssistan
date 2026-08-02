@@ -23,6 +23,7 @@ if hasattr(sys.stderr, "reconfigure"):
 
 demo = gr.ChatInterface(
     fn=predict,
+    type="messages",
     title="Fitandsleek AI Assistant",
     description=(
         "Ask in Khmer or English about Fitandsleek products, prices, stock, "
@@ -36,7 +37,11 @@ demo = gr.ChatInterface(
         "មានអាវទេ?",
         "Which size should I choose?",
     ],
-    chatbot=gr.Chatbot(render_markdown=True, height=560),
+    chatbot=gr.Chatbot(
+        type="messages",
+        render_markdown=True,
+        height=560,
+    ),
     concurrency_limit=None,
 )
 
@@ -45,8 +50,8 @@ demo.queue(default_concurrency_limit=8)
 
 if __name__ == "__main__":
     # Lazy-load LLM on first need (avoids startup crash from background warmup)
+    # Note: do not pass footer_links — unsupported on Gradio 5.x (HF Spaces sdk_version)
     demo.launch(
         server_name="0.0.0.0",
         server_port=config.PORT,
-        footer_links=[],
     )

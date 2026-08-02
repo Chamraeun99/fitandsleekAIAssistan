@@ -386,6 +386,8 @@ def product_matches_category(item, terms):
 def wants_store_policy_ask(text):
     """Return / pay / ship / policy — answer FAQ before product browse."""
     cleaned = normalize_khmer_digits((text or "").lower())
+    # Informal Khmer: ដូរ ≈ ប្តូរ (exchange)
+    cleaned = cleaned.replace("ដូរទំនិញ", "ប្តូរទំនិញ").replace("ដូរ", "ប្តូរ")
     return any(
         k in cleaned
         for k in (
@@ -398,6 +400,10 @@ def wants_store_policy_ask(text):
             "ប្តូរ",
             "ត្រឡប់",
             "សងលុយ",
+            "ដូរ",
+            "ដូរទំនិញ",
+            "អាចដូរ",
+            "អាចប្តូរ",
             "payment",
             "how can i pay",
             "how do i pay",
@@ -961,6 +967,10 @@ def try_fast_answer(text, store_info, lang="km", allow_faq=True, allow_products=
         return "សូមអរគុណ! បើចង់សួរបន្តអំពីទំនិញ ឬហាង Fitandsleek សូមសរសេរមកបាន។"
 
     faq_answer = match_faq_answer(cleaned, store_info, lang=lang)
+    # Return / exchange / pay / ship must win over bare «ទំនិញ» catalog listing
+    if faq_answer and wants_store_policy_ask(cleaned):
+        return faq_answer
+
     if faq_answer and any(
         k in cleaned
         for k in (
@@ -2275,6 +2285,8 @@ def try_category_browse_answer(text, lang="km"):
     cleaned = normalize_khmer_digits(re.sub(r"\s+", " ", (text or "").strip().lower()))
     cleaned = cleaned.replace("ពណ័", "ពណ៌")
     cleaned = cleaned.replace("សរ", "ស")
+    if wants_store_policy_ask(cleaned):
+        return None  # return/exchange/pay/ship → FAQ, not catalog
     if parse_budget_usd(cleaned) is not None:
         return None  # budget path handles it
     if wants_color_question(cleaned):
@@ -2649,6 +2661,8 @@ def try_hero_product_answer(text, lang="km"):
 def wants_sales_catalog_chat(text):
     """Browse / recommend / 'what products' → LLM sales pitch when USE_LLM=1."""
     cleaned = re.sub(r"\s+", " ", (text or "").strip().lower())
+    if wants_store_policy_ask(cleaned):
+        return False
     if wants_one_best_product(cleaned):
         return True
     keys = (
