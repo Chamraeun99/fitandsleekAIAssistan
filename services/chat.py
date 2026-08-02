@@ -288,6 +288,19 @@ def normalize_khmer_digits(text):
     return (text or "").translate(table)
 
 
+def _term_in_text(term, cleaned):
+    """Khmer: substring OK. Latin: whole-word so «hat» ≠ «What»."""
+    term = (term or "").lower().strip()
+    if not term or not cleaned:
+        return False
+    if re.search(r"[\u1780-\u17FF]", term):
+        return term in cleaned
+    # Multi-word phrases (dad hat, t shirt)
+    if " " in term or "-" in term:
+        return term in cleaned
+    return re.search(rf"(?<!\w){re.escape(term)}(?!\w)", cleaned) is not None
+
+
 def detect_wanted_category(text):
     """Return (label_km, label_en, match_terms) if user named a product type."""
     cleaned = normalize_khmer_digits(text or "").lower()
@@ -357,7 +370,7 @@ def detect_wanted_category(text):
         ),
     ]
     for label_km, label_en, terms in rules:
-        if any(t in cleaned for t in terms):
+        if any(_term_in_text(t, cleaned) for t in terms):
             return label_km, label_en, terms
     return None
 
@@ -367,7 +380,42 @@ def product_matches_category(item, terms):
         str(item.get(k, ""))
         for k in ("name", "product", "category", "description")
     ).lower()
-    return any(t.lower() in blob for t in terms)
+    return any(_term_in_text(t, blob) for t in terms)
+
+
+def wants_store_policy_ask(text):
+    """Return / pay / ship / policy — answer FAQ before product browse."""
+    cleaned = normalize_khmer_digits((text or "").lower())
+    return any(
+        k in cleaned
+        for k in (
+            "return",
+            "returns",
+            "exchange",
+            "refund",
+            "policy",
+            "policies",
+            "ប្តូរ",
+            "ត្រឡប់",
+            "សងលុយ",
+            "payment",
+            "how can i pay",
+            "how do i pay",
+            "បង់",
+            "ទូទាត់",
+            "khqr",
+            "delivery",
+            "shipping",
+            "ដឹក",
+            "shipping fee",
+            "ថ្លៃដឹក",
+            "track order",
+            "តាមដាន",
+            "cancel order",
+            "លុបកម្មង់",
+        )
+    )
+
 
 
 def load_catalog_products():
@@ -3421,6 +3469,14 @@ def predict(message, history):
         if bridge:
             return bridge
 
+        # Policies (return/pay/ship) before catalog browse — avoid «What»→hat false match
+        if wants_store_policy_ask(text):
+            policy = try_fast_answer(
+                text, store_info, lang=lang, allow_faq=True, allow_products=False
+            )
+            if policy:
+                return policy
+
         recommend = try_recommend_answer(text, lang=lang)
         if recommend:
             return recommend
@@ -3522,6 +3578,13 @@ def predict(message, history):
     bridge = try_general_bridge_answer(text, store_info, lang=lang)
     if bridge:
         return bridge
+
+    if wants_store_policy_ask(text):
+        policy = try_fast_answer(
+            text, store_info, lang=lang, allow_faq=True, allow_products=False
+        )
+        if policy:
+            return policy
 
     recommend = try_recommend_answer(text, lang=lang)
     if recommend:

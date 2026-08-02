@@ -20,6 +20,7 @@ __pycache__/
 .vscode/
 *.log
 docker-gpu-build.log
+data/text_quality_report.json
 models/*
 !models/.gitkeep
 !models/.gitignore
